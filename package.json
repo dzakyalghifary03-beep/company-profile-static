@@ -1,0 +1,21 @@
+{
+  "name": "company-profile-static",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.1.1"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.0",
+    "@tailwindcss/vite": "^4.3.2",
+    "aos": "^2.3.4",
+    "lucide": "^1.23.0",
+    "tailwindcss": "^4.3.2"
+  }
+}
